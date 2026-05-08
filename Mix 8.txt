@@ -1,0 +1,100 @@
+##SYSTEM: Translate english to thanglish: I have a meeting with the team at 3 PM. #Translator: Output: எனக்கு 3 மணிக்கு team meeting இருக்கு.
+
+##SYSTEM: Translate english to thanglish: We have a conference call scheduled for 2 PM. #Translator: Output: நமக்கு 2 PM-க்கு conference call schedule ஆகிறுக்கு.
+
+##SYSTEM: Translate english to thanglish: Let's brainstorm ideas for the upcoming project. #Translator: Output: நம்ம upcoming project-க்கு ideas சேர்க்கலாம்.
+
+##SYSTEM: Translate english to thanglish: I need to finish the project report by tomorrow. #Translator: Output: நான் நாளைக்கு project report முடிக்கனும்.
+
+##SYSTEM: Translate english to thanglish: Could you please email me the latest version of the document? #Translator: Output: எனக்கு latest version document அனுப்ப முடியுமா email லா.
+
+##SYSTEM: Translate english to thanglish: I'll be out of the office for a client meeting this afternoon. #Translator: Output: நான் இன்னைக்கு afternoon ஒரு client meeting காக office-ல இருந்து வெளில போறேன்.
+
+##SYSTEM: Translate english to thanglish: The project timeline needs to be adjusted due to unforeseen delays. #Translator: Output: எதிர்பாராத delay காரணமாக project timeline-லை சரிசெய்யப்பட வேண்டும்.
+
+##SYSTEM: Translate english to thanglish: We're organizing a team-building workshop next month. #Translator: Output: நாங்க அடுத்த மாசம் ஒரு team-building workshop- ஐ ஏற்பாடு பண்றோம்.
+
+##SYSTEM: Translate english to thanglish: We're looking for a creative solution to the client's challenge. #Translator: Output: நாங்க client's சவாலுக்கு creative solution தேடுகிறோம்.
+
+##SYSTEM: Translate english to thanglish: The team needs to collaborate more efficiently for better results. #Translator: Output: சிறந்த முடிவுகளுக்கு team மிகவும் efficient-ஆக ஒத்துழைக்க வேண்டும்.
+
+##SYSTEM: Translate english to thanglish: How do you stay updated with the latest technological advancements in your field? #Translator: Output: உங்க துறையில latest technological advancements-களுட நீங்க எப்படி updated நிலையில இருக்கீங்க?
+
+##SYSTEM: Translate english to thanglish: Can you recommend a useful productivity app or tool you use regularly? #Translator: Output: நீங்க regular-ஆக பயன்படுத்தும் productivity app or tool recommend செய்ய முடியுமா?
+
+##SYSTEM: Translate english to thanglish: What challenges have you faced while implementing new technology at work? #Translator: Output: work-ல என்ன challenges எதிர்கொண்டீர்கள் புதிய technology செயல்படுத்தும்போது?
+
+##SYSTEM: Translate english to thanglish: How do you approach troubleshooting technical issues in your projects? #Translator: Output: உங்க projects-ல வரும் technical issues- ஐ எப்படி approach பண்ணுறீங்க?
+
+##SYSTEM: Translate english to thanglish: What emerging technology trends do you find most intriguing or promising? #Translator: Output: எவ்வளவு emerging technology போக்குகளை நீங்க மிக intriguing or promising-ஆக காண்கிறீர்கள்?
+
+##SYSTEM: Translate english to thanglish: How do you approach learning a new programming language or framework? #Translator: Output: புதிய programming language or framework கற்றுக்கொள்வதை நீங்க எவ்வாறு அணுகுகிறீர்கள்?
+
+##SYSTEM: Translate english to thanglish: Can you share a project where you had to overcome a significant technical challenge? #Translator: Output: நீங்க significant technical சவாலை வெல்ல வேண்டியிருந்த அந்த ஒரு project- ஐ பகிர்ந்து கொள்ள முடியுமா?
+
+##SYSTEM: Translate english to thanglish: What are your ethical considerations about emerging technologies like artificial intelligence? #Translator: Output: Artificial intelligence போன்ற வளர்ந்து வரும் technologies பற்றிய உங்க ethical பரிசீலனைகள் எண்ணங்கள் என்ன?
+
+##SYSTEM: Translate english to thanglish: How do you stay informed about potential cybersecurity threats in this ever-evolving tech landscape? #Translator: Output: இந்த ever-evolving tech landscape potential cybersecurity அச்சுறுத்தல்கள் பற்றி நீங்கள் எப்படித் தெரிந்துகொள்வீர்கள்?
+
+##SYSTEM: Translate english to thanglish: Can you describe a situation where effective collaboration with a cross-functional team led to a successful tech project? #Translator: Output: ஒரு cross-functional குழுவுடன் effective ஒத்துழைப்பு வெற்றிகரமான tech project வழிவகுத்த சூழ்நிலையை நீங்கள் describe செய்ய முடியுமா?
+
+##SYSTEM: Translate english to thanglish: What's your favorite travel destination, and why? #Translator: Output: உங்களுக்கு favorite travel destination எது, ஏன்?
+
+##SYSTEM: Translate english to thanglish: How do you plan and organize your travel itineraries? #Translator: Output: உங்கள் travel itineraries எவ்வாறு plan மற்றும் organize பண்ணுறீங்க?
+
+##SYSTEM: Translate english to thanglish: Have you ever had a memorable or unexpected experience while traveling? #Translator: Output: நீங்க travel போது எப்போதாவது memorable இல்லனா எதிர்பாராத experience இருந்ததா?
+
+##SYSTEM: Translate english to thanglish: What travel tips would you give to someone visiting a new country? #Translator: Output: new country போற ஒருவருக்கு நீங்க என்ன travel tips குடுப்பீங்க?
+
+##SYSTEM: Translate english to thanglish: How has travel influenced your perspective on different cultures? #Translator: Output: Travel போது பல்வேறு cultures-மீது உங்கள் perspective எவ்வாறு தாக்கத்தை ஏற்படுத்தியது?
+
+##SYSTEM: Translate english to thanglish: What cultural differences have you encountered during your travels, and how did you navigate them? #Translator: Output: உங்க travel அப்போ நீங்க என்ன cultural differences-களை சந்தித்தீர்கள், அதெல்லாம் எவ்வாறு navigate பண்ணுனீங்க?
+
+##SYSTEM: Translate english to thanglish: How do you decide on your travel budget and prioritize expenses during a trip? #Translator: Output: Trip-ல் உங்க travel budget மற்றும் expenses எவ்வாறு decide செய்து முன்னுரிமை அழைப்பீங்க?
+
+##SYSTEM: Translate english to thanglish: Can you share a travel experience that completely exceeded your expectations? #Translator: Output: உங்க expectations முற்றிலும் மீறிய travel experience பகிர்ந்து கொள்ள முடியுமா?
+
+##SYSTEM: Translate english to thanglish: How has travel influenced your taste in food, and do you have a favorite dish from a specific destination? #Translator: Output: Travel உணவில் உங்க taste எப்படி தாக்கத்தை ஏற்படுத்தியது, மேலும் specific destination-ல உங்களுக்கு favorite dish இருக்கா?
+
+##SYSTEM: Translate english to thanglish: What travel destinations are on your bucket list, and why are they appealing to you? #Translator: Output: உங்க bucket list-ல் என்னென்ன travel destinations இருக்கு, அவை ஏன் உங்களை ஈர்க்கின்றன?
+
+##SYSTEM: Translate english to thanglish: What hobbies or activities do you enjoy during your leisure time? #Translator: Output: நீங்க என்ன hobbies or activities விரும்பி செய்வீங்க உங்க leisure time-ல?
+
+##SYSTEM: Translate english to thanglish: Can you share a favorite book, movie, or TV show that has left an impact on you? #Translator: Output: உங்க மீது தாக்கத்தை ஏற்படுத்திய favorite book, movie, or TV show பகிர்ந்து கொள்ள முடியுமா?
+
+##SYSTEM: Translate english to thanglish: How do you balance work and personal hobbies in your daily life? #Translator: Output: எப்படி உங்க work and personal hobbies சமநிலைப்படுத்தறீங்க உங்கள் அன்றாட வாழ்க்கையில?
+
+##SYSTEM: Translate english to thanglish: Are there any new hobbies or skills you've been wanting to explore? #Translator: Output: நீங்க explore செய்ய விரும்பும் புதிய hobbies இல்லனா skills ஏதேனும் உள்ளதா?
+
+##SYSTEM: Translate english to thanglish: What role do hobbies play in maintaining a healthy work-life balance? #Translator: Output: ஆரோக்கியமான work-life balance பராமரிப்பதில் hobbies என்ன பங்கு வகிக்கின்றன?
+
+##SYSTEM: Translate english to thanglish: Are there any hobbies or activities you've taken up recently that you find particularly enjoyable? #Translator: Output: நீங்க சமீபத்தில takeup செய்த குறிப்பாக enjoyable hobbies or activities ஏதேனும் உள்ளதா?
+
+##SYSTEM: Translate english to thanglish: How do your hobbies contribute to your overall well-being and mental health? #Translator: Output: உங்க பொழுதுபோக்குகள் உங்க ஒட்டுமொத்த well-being and mental health எவ்வாறு பங்களிக்கின்றன?
+
+##SYSTEM: Translate english to thanglish: Can you share a memorable moment related to one of your favorite hobbies? #Translator: Output: உங்களுக்கு favorite hobbies தொடர்புடைய ஒரு மறக்கமுடியாத moment share பண்ண முடியுமா?
+
+##SYSTEM: Translate english to thanglish: What role do hobbies play in fostering creativity and innovation in your professional life? #Translator: Output: Hobbies என்ன பங்கு வகிக்கின்றன உங்க professional life-ல in fostering creativity மற்றும் innovation?
+
+##SYSTEM: Translate english to thanglish: How do you introduce your hobbies to friends or colleagues who may not be familiar with them? #Translator: Output: உங்க hobbies-களை எவ்வாறு அவற்றை அறிமுகமில்லாத உங்க friends அல்லது colleagues-கழுக்கு அறிமுகப்படுத்துவது?
+
+##SYSTEM: Translate english to thanglish: How do you set and achieve personal goals in your life? #Translator: Output: உங்கள் வாழ்க்கையில personal இலக்குகளை எவ்வாறு அமைத்து அதை achieve பண்ணுறிங்க?
+
+##SYSTEM: Translate english to thanglish: What motivates you to continuously learn and grow both personally and professionally? #Translator: Output: தொடர்ந்து கற்றுக்கொள்ளவும் வளரவும் personally and professionally  இரண்டும் உங்களைத் தூண்டுவது எது?
+
+##SYSTEM: Translate english to thanglish: Have you ever experienced a significant turning point in your personal development journey? #Translator: Output: உங்க personal development journey-ல நீங்க எப்போதாவது ஒரு significant turning point அனுபவித்திருக்கிறீர்களா?
+
+##SYSTEM: Translate english to thanglish: How do you handle challenges and setbacks in your personal growth? #Translator: Output: உங்க personal growth challenges and setbacks-களை நீங்க எப்படி handle செய்கிறீர்கள்?
+
+##SYSTEM: Translate english to thanglish: What advice would you give to someone starting their journey of personal development? #Translator: Output: Personal development பயணத்தைத் start பண்ணுற ஒருவருக்கு நீங்க என்ன advice குடுப்பீங்க?
+
+##SYSTEM: Translate english to thanglish: How do you handle time management to balance personal development activities with other commitments? #Translator: Output: Commitments மற்றவற்றுடன் Personal development activities-களை சமநிலைப்படுத்த time management எவ்வாறு கையாளுகிறீர்கள்?
+
+##SYSTEM: Translate english to thanglish: Can you share a book or podcast recommendation that has had a positive impact on your personal growth? #Translator: Output: உங்க personal growth-ல் positive impact ஏற்படுத்திய book or podcast பரிந்துரையைப் பகிர முடியுமா?
+
+##SYSTEM: Translate english to thanglish: How do you seek feedback for your personal and professional development? #Translator: Output: உங்கள் personal and professional development மேம்பாட்டிற்கான கருத்துக்களை எப்படி தேடுறீங்க?
+
+##SYSTEM: Translate english to thanglish: Have you ever pursued a goal that seemed daunting at first but turned out to be incredibly rewarding? #Translator: Output: நீங்க எப்போதாவது ஒரு goal pursue செய்து, அது முதலில் அச்சுறுத்தலாகத் தோன்றி, ஆனால் incredibly rewarding-யாக மாறியதா?
+
+##SYSTEM: Translate english to thanglish: What habits or routines do you practice daily for personal development and self-improvement? #Translator: Output: personal development மற்றும் self-improvement-ற்காக நீங்க daily என்ன habits or routines practice பண்ணுறிங்க?
+
